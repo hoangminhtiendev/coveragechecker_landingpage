@@ -1,0 +1,42 @@
+:root { --navy: #14284e; --deep: #0d1a35; --line: #2f4a7a; --text: #f2f5fa; --soft: #bed6f0; --green: #4be38a; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--navy); color: var(--text); font: 1.0625rem/1.6 system-ui, "Segoe UI", Roboto, sans-serif; }
+a { color: var(--soft); text-underline-offset: 0.2em; }
+a:hover { color: var(--text); }
+:focus-visible { outline: 3px solid var(--green); outline-offset: 3px; }
+img { display: block; max-width: 100%; height: auto; }
+h1, h2 { line-height: 1.12; letter-spacing: -0.02em; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(2.5rem, 6vw, 4rem); }
+h2 { font-size: clamp(1.75rem, 3.6vw, 2.5rem); }
+p { margin: 1rem 0 0; }
+.wrap { max-width: 68rem; margin: 0 auto; padding: 0 1.5rem; }
+.top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1.25rem; }
+.brand { display: flex; align-items: center; gap: 0.75rem; color: var(--text); font-weight: 650; text-decoration: none; }
+.brand img { width: 40px; height: 40px; border-radius: 10px; }
+.top nav { display: flex; gap: 1.5rem; }
+.row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 24rem); gap: clamp(2rem, 7vw, 6rem); align-items: center; padding-top: 4rem; }
+.row > img { width: 100%; align-self: end; }
+.row > div { max-width: 34rem; padding-bottom: 4rem; }
+.flip { grid-template-columns: minmax(0, 24rem) minmax(0, 1fr); }
+.flip > img { order: -1; }
+section { border-top: 1px solid var(--line); }
+.hero { padding-top: 1rem; }
+.lead { font-size: 1.25rem; color: var(--soft); }
+.soon { display: inline-block; margin-top: 2rem; padding: 0.75rem 1.25rem; border-radius: 0.6rem; background: var(--green); color: #06250f; font-weight: 650; text-decoration: none; }
+a.soon:hover { background: #7bf0ab; color: #06250f; }
+ul { margin: 1.25rem 0 0; padding-left: 1.2rem; }
+li { margin-top: 0.5rem; }
+li::marker { color: var(--green); }
+.dark { background: var(--deep); }
+.notes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 3rem clamp(2rem, 7vw, 6rem); padding-block: 4.5rem; }
+footer { border-top: 1px solid var(--line); background: var(--deep); color: var(--soft); font-size: 0.95rem; }
+footer .wrap { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; padding-block: 1.75rem; }
+.policy { max-width: 44rem; padding-block: 2.5rem 5rem; }
+.policy h1 { font-size: clamp(2rem, 5vw, 2.75rem); }
+.policy h2 { font-size: 1.35rem; margin-top: 2.5rem; letter-spacing: -0.01em; }
+@media (max-width: 760px) {
+  .row, .flip { grid-template-columns: minmax(0, 1fr); gap: 0; padding-top: 3rem; }
+  .hero { padding-top: 1rem; }
+  .row > div { padding-bottom: 2.5rem; }
+  .row > img, .flip > img { order: 1; max-width: 22rem; margin: 0 auto; }
+}

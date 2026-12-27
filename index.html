@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coverage Checker: 4G and 5G signal app for Android</title>
+<meta name="description" content="Measure 4G and 5G signal, map your coverage and check a spot for FWA internet.">
+<meta property="og:title" content="Coverage Checker">
+<meta property="og:description" content="Measure 4G and 5G signal, map your coverage and check a spot for FWA internet.">
+<meta name="theme-color" content="#14284e">
+<link rel="icon" href="images/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="wrap top">
+  <a class="brand" href="./"><img src="images/icon.png" alt="" width="40" height="40">Coverage Checker</a>
+  <nav><a href="#features">Features</a><a href="privacy/">Privacy</a></nav>
+</header>
+
+<main>
+<div class="wrap row hero">
+  <div>
+    <h1>See what your phone really gets from the network</h1>
+    <p class="lead">Coverage Checker shows what your phone's modem reports: which 4G and 5G cells it is using, how strong and clean the signal is, and how that changes as you move.</p>
+    <p>It is made for network engineers, installers and sales teams, and for anyone who wants more than signal bars.</p>
+    <!-- When the app is live, replace the next line with:
+    <a class="soon" href="https://play.google.com/store/apps/details?id=dev.coveragechecker">Get it on Google Play</a> -->
+    <span class="soon">Coming soon to Google Play</span>
+  </div>
+  <img src="images/live.webp" width="880" height="1650" alt="Live tab with the serving 4G cell, its signal strength, quality and noise values, and details such as band and channel">
+</div>
+
+<section id="features"><div class="wrap row flip">
+  <div>
+    <h2>Live cell details</h2>
+    <ul>
+      <li>RSRP, RSRQ and SINR in large, colour-coded numbers</li>
+      <li>Band, bandwidth, channel (EARFCN / NR-ARFCN), PCI, TAC and cell ID</li>
+      <li>RSSI, CQI and timing advance on 4G</li>
+      <li>5G status: standalone (SA), non-standalone (NSA) or disconnected</li>
+      <li>Neighbor cells in one table</li>
+      <li>Dual SIM: choose which SIM to look at</li>
+    </ul>
+    <h2 style="margin-top:3rem">Signal chart</h2>
+    <p>See RSRP, RSRQ and SINR for the last 5 minutes, with minimum, average and maximum for 4G and 5G.</p>
+  </div>
+  <img src="images/chart.webp" width="880" height="1650" loading="lazy" alt="Chart tab with a line of 4G signal strength over the last 5 minutes and a table of minimum, average and maximum">
+</div></section>
+
+<section><div class="wrap row">
+  <div>
+    <h2>Map your coverage</h2>
+    <p>Record while you walk or drive, then see each sample on the map, coloured from excellent to very poor.</p>
+  </div>
+  <img src="images/map.webp" width="880" height="1650" loading="lazy" alt="Map tab with recorded samples as coloured dots along a road, and a legend of signal levels">
+</div></section>
+
+<section><div class="wrap row flip">
+  <div>
+    <h2>Record and export</h2>
+    <ul>
+      <li>Record the signal of every SIM with its GPS position every 2 seconds</li>
+      <li>Export a session as a CSV file for your spreadsheet or GIS tool</li>
+    </ul>
+    <p>Recording runs while the app is open, and the screen stays on.</p>
+  </div>
+  <img src="images/log.webp" width="880" height="1650" loading="lazy" alt="Log tab with saved recording sessions and buttons to save as CSV, show on the map or delete">
+</div></section>
+
+<section><div class="wrap row">
+  <div>
+    <h2>Check a spot for FWA</h2>
+    <p>Find out if a spot suits a 4G or 5G fixed wireless access (FWA) router. Put the phone where the router will stand and start the check.</p>
+    <p>The app measures signal strength, quality and stability, then gives a clear result with advice. The 5G check also measures download, upload and ping over mobile data.</p>
+    <p>Save the result with a place name and share it as a text report.</p>
+  </div>
+  <img src="images/fwa.webp" width="880" height="1650" loading="lazy" alt="Site check result reading Sell with care, with advice and the measured values against their limits">
+</div></section>
+
+<section><div class="wrap row flip">
+  <div>
+    <h2>Use your own cell file</h2>
+    <p>Import a CSV file of your cells to see cell names in the app and antenna sectors on the map. A template is included.</p>
+  </div>
+  <img src="images/cellfile.webp" width="880" height="1650" loading="lazy" alt="Import guide listing the columns a cell file needs, with buttons to save a template or choose a file">
+</div></section>
+
+<section class="dark"><div class="wrap notes">
+  <div>
+    <h2>Good to know</h2>
+    <ul>
+      <li>Needs Android 13 or later and a SIM card.</li>
+      <li>Values come from the phone's modem. Some phones do not report every value, especially for 5G.</li>
+      <li>The 5G check can use up to about 600 MB of mobile data. Your operator may charge for it.</li>
+      <li>FWA results are based on common planning values. They are a guide, not a guarantee of speed or service.</li>
+    </ul>
+  </div>
+  <div id="privacy">
+    <h2>Permissions and privacy</h2>
+    <ul>
+      <li><strong>Precise location:</strong> Android requires it to read cell information. It is also used to place recorded samples on the map.</li>
+      <li><strong>Phone:</strong> used to show each SIM separately.</li>
+    </ul>
+    <p>Recordings, positions and your cell file stay on your phone unless you export or share them. The app has no account and no ads. It connects to the internet to download map tiles from OpenStreetMap and to run the 5G speed test on Cloudflare's servers.</p>
+    <p><a href="privacy/">Read the full privacy policy</a></p>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <span>© 2026 Hoang Minh Tien</span>
+  <a href="privacy/">Privacy policy</a>
+  <a href="mailto:hoangminhtien.dev@gmail.com">Contact</a>
+  <span>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a></span>
+</div></footer>
+</body>
+</html>
